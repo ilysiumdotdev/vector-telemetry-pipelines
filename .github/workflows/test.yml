@@ -11,7 +11,7 @@ jobs:
     name: Test ${{ matrix.target.name }} Configuration
     runs-on: ubuntu-latest
     container:
-      image: timberio/vector:nightly-alpine
+      image: timberio/vector:nightly-alpine@sha256:268f40fa7f9873cc8949eabde82634d92c726d9de55d91d2b53cb0690e7bc099
     strategy:
       fail-fast: false
       matrix:
