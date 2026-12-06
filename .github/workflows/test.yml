@@ -3,7 +3,7 @@ name: Vector Pipeline Tests
 on:
   pull_request:
     paths:
-      - config/**
+      - vector/**
       - tests/**
 
 jobs:
